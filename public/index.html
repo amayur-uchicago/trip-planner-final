@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233B">
+  <title>Trip planner</title>
+  <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/barlow-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mast-in">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FFC20E"/><g transform="translate(8 8) rotate(45 12 12)" fill="#10233B"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></g></svg>
+      <div>
+        <h1 class="title">Trip planner</h1>
+        <p class="sub">We plan your trip one decision at a time, and you approve every step.</p>
+      </div>
+      <button type="button" class="mast-btn no-print" data-act="reset" aria-label="Start over: erase this trip and begin a new one">Start over</button>
+    </div>
+    <nav id="nav" class="nav" aria-label="Planning steps"></nav>
+  </div>
+</header>
+<div class="root">
+  <div id="banner" class="banner" hidden></div>
+  <main id="view"></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
